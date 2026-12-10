@@ -55,9 +55,3 @@ The first channel sweep shows that the JT outlet reaches nitrogen's low-pressure
 4. Parameter-sweep heat map of final temperature.
 5. Pareto plot of cooldown time versus parasitic heat leak.
 6. Validation plot with model, reference data, and error band.
-
-## What would make the work genuinely yours
-
-The strongest contribution is not claiming a new cryocooler. It is a defensible design study that identifies the dominant design variables, exposes the tradeoffs, and shows when a low-order model is adequate and when CFD or experiments become necessary.
-
-
