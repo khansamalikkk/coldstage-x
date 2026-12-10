@@ -25,9 +25,7 @@ The current baseline gives an inlet quality of approximately 0.337 for the model
 
 HEM is appropriate as a transparent first screen, but microchannel two-phase pressure-drop experiments often show meaningful deviation from homogeneous predictions. A separated-flow or flow-pattern-based correlation should be the next model comparison.
 
-## Safe experimental validation plan
-
-Do not construct the full 11 MPa cryogenic loop without a supervised laboratory, pressure-rated components, relief devices, remote operation, and formal hazard review. A staged validation pathway is safer:
+## Experimental validation plan
 
 1. Validate pressure sensors and data acquisition with a low-pressure air loop.
 2. Measure single-phase pressure drop through interchangeable channel restrictions.
