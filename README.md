@@ -4,11 +4,11 @@ Model-based design and optimization of a miniature cryogenic cold stage for infr
 
 This repository contains a reduced-order, transient thermal model for a miniature cold stage supplied by a real gas expansion device. The modeled stage assumes a separate precooling stage, which is physically necessary for a nitrogen JT stage targeting approximately 120 K; a room-temperature single-stage throttling model should not be presented as a cryogenic cooler. It is intentionally software-agnostic: the first version uses Python and CoolProp, while later versions can add OpenFOAM CFD, experimental data, or a Simulink implementation.
 
-## Research question
+## Problem Statement
 
 How should the operating point and thermal architecture of a miniature cold stage be selected to reduce cooldown time while keeping the detector below a target temperature under a changing heat load?
 
-## Scope of v0.1
+## Scope 
 
 - Real-fluid JT outlet-temperature calculation using CoolProp.
 - Lumped transient cold-stage energy balance downstream of a precooler.
@@ -51,17 +51,3 @@ Run the two-phase and literature checks with:
 py scripts\two_phase_screen.py
 py scripts\literature_validation.py
 ```
-
-## Planned research upgrades
-
-1. Replace the current constant-property channel correlations with a distributed variable-property model.
-2. Add uncertainty propagation for heat load, conductance, and mass-flow error.
-3. Validate against published cold-stage cooldown data.
-4. Compare selected geometries with OpenFOAM.
-5. Add a small benchtop thermal-flow experiment for pressure-drop and time-constant validation.
-
-## CV description
-
-> Developed a Python reduced-order model for transient thermal design of a miniature cryogenic cold stage for infrared detector stabilization. Integrated real-fluid property calculations, expansion-device behavior, parasitic heat-leak modeling, parameter sweeps, and design-objective analysis with automated numerical sanity checks.
-
-
