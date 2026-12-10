@@ -1,0 +1,3 @@
+source,high_pressure_MPa,low_pressure_MPa,supply_temperature_K,reported_endpoint_K,reported_cooldown_s,model_jt_temperature_K,temperature_error_K,absolute_percentage_error,cooldown_comparison
+"Qi et al. 2023, Applied Thermal Engineering",11.1,0.24,295.0,88.5,1800.0,85.49573801901417,-3.004261980985831,3.3946463061986787,not_identical: model thermal mass and experimental heat leaks are not published here
+
