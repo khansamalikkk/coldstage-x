@@ -81,9 +81,3 @@ The model was benchmarked against the published nitrogen micromachined-cooler ca
 3. Validate the recuperator against a published micromachined-cooler cooldown curve.
 4. Build a safe low-pressure benchtop airflow rig to measure pressure drop and thermal time constant.
 5. Use OpenFOAM only after the reduced-order model identifies a small number of geometries worth detailed CFD.
-
-## Interview explanation
-
-> I treated the infrared detector as a thermal system rather than starting with a software package. I first established the real-fluid JT state using constant enthalpy, then added a counter-flow recuperator, channel-level pressure-drop estimates, a transient detector model, and uncertainty-based design ranking. The main result was that nitrogen reaches a saturation-temperature plateau, so the design objective shifts from simply lowering JT temperature to balancing cooldown time, capacity, hydraulic loss, and robustness.
-
-
